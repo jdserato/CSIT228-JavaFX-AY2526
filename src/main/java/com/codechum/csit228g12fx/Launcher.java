@@ -1,0 +1,9 @@
+package com.codechum.csit228g12fx;
+
+import javafx.application.Application;
+
+public class Launcher {
+    public static void main(String[] args) {
+        Application.launch(HelloApplication.class, args);
+    }
+}
